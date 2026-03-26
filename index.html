@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>أذكاري اليومية الذكية</title>
+
+  <!-- خط عربي -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- ربط ملف التنسيق -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>🕌 أذكاري اليومية الذكية</header>
+
+  <div class="container">
+    <select id="category" onchange="loadAzkar()">
+      <option value="morning">🌅 أذكار الصباح</option>
+      <option value="evening">🌙 أذكار المساء</option>
+      <option value="sleep">😴 أذكار النوم</option>
+      <option value="wake">☀️ أذكار الاستيقاظ</option>
+      <option value="prayer">🕋 أذكار بعد الصلاة</option>
+    </select>
+
+    <div class="zekr-box" id="zekr-box">
+      <p id="zekr-text">اضغط على "ذكر جديد" لعرض الأذكار</p>
+    </div>
+
+    <button onclick="nextZekr()">ذكر جديد 🔁</button>
+    <button onclick="playAudio()">تشغيل الصوت 🔊</button>
+    <button class="notify" onclick="toggleNotifications()">🔔 التذكير اليومي</button>
+
+    <audio id="zekr-audio" src=""></audio>
+
+    <div class="ad-box">🪧 مساحة مخصصة لإعلانات AdMob</div>
+  </div>
+
+  <footer>© 2025 أذكاري اليومية الذكية</footer>
+
+  <!-- ربط ملف الجافاسكربت -->
+  <script src="script.js"></script>
+</body>
+</html>
